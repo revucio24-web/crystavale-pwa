@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="46%" r="62%">
+      <stop offset="0%" stop-color="#18293b"/>
+      <stop offset="55%" stop-color="#0f1824"/>
+      <stop offset="100%" stop-color="#090e15"/>
+    </radialGradient>
+    <radialGradient id="cyanAura" cx="50%" cy="54%" r="44%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.45"/>
+      <stop offset="45%" stop-color="#06b6d4" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="warmAura" cx="68%" cy="34%" r="26%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#f97316" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="crystalLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a5f3fc"/>
+      <stop offset="45%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#0e7490"/>
+    </linearGradient>
+    <linearGradient id="crystalRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#cffafe"/>
+      <stop offset="55%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#155e75"/>
+    </linearGradient>
+    <linearGradient id="lanternGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="55%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep twilight slate background -->
+  <rect width="512" height="512" fill="url(#bgGlow)"/>
+  <circle cx="256" cy="280" r="210" fill="url(#cyanAura)"/>
+  <circle cx="348" cy="175" r="120" fill="url(#warmAura)"/>
+
+  <!-- Subtle twinkling twilight stars -->
+  <g fill="#e2e8f0" opacity="0.65">
+    <rect x="78" y="84" width="4" height="4" rx="1"/>
+    <rect x="136" y="54" width="3" height="3" rx="1" opacity="0.5"/>
+    <rect x="412" y="72" width="5" height="5" rx="1"/>
+    <rect x="442" y="138" width="3" height="3" rx="1" opacity="0.55"/>
+    <rect x="64" y="218" width="3" height="3" rx="1" opacity="0.45"/>
+    <rect x="424" y="378" width="4" height="4" rx="1" opacity="0.5"/>
+    <rect x="92" y="394" width="4" height="4" rx="1" opacity="0.4"/>
+  </g>
+
+  <!-- Floating bottom basalt spire & shadow -->
+  <ellipse cx="256" cy="438" rx="108" ry="18" fill="#05080d" opacity="0.72"/>
+  <polygon points="184,358 256,436 328,358 256,332" fill="#1e2530"/>
+  <polygon points="184,358 256,436 256,368" fill="#2c3545"/>
+  <polygon points="256,436 328,358 256,368" fill="#141923"/>
+
+  <!-- Left Monolith Half (Basalt & Slate) -->
+  <g>
+    <!-- Top cap left -->
+    <polygon points="104,224 196,176 244,200 184,264" fill="#64748b"/>
+    <polygon points="118,224 196,184 234,204 182,254" fill="#7c8ea4"/>
+    <!-- Left front face -->
+    <polygon points="104,224 184,264 184,368 118,324" fill="#334155"/>
+    <!-- Facet step detail -->
+    <polygon points="104,256 146,278 146,342 118,324" fill="#273244"/>
+    <!-- Inner rift wall facing crystal -->
+    <polygon points="184,264 244,200 242,354 184,368" fill="#1b2432"/>
+    <!-- Cyan bounce light on inner wall -->
+    <polygon points="196,262 238,218 238,348 196,360" fill="#0e7490" opacity="0.45"/>
+  </g>
+
+  <!-- Right Monolith Half (Deep Basalt & Moss/Stone) -->
+  <g>
+    <!-- Top cap right -->
+    <polygon points="268,200 326,172 408,218 332,262" fill="#475569"/>
+    <polygon points="278,204 326,180 394,218 330,252" fill="#5b6d82"/>
+    <!-- Right front-left inner rift face -->
+    <polygon points="268,200 332,262 332,366 266,350" fill="#283548"/>
+    <polygon points="274,218 320,264 320,358 272,344" fill="#0891b2" opacity="0.38"/>
+    <!-- Right outer face -->
+    <polygon points="332,262 408,218 394,322 332,366" fill="#1e293b"/>
+    <polygon points="366,242 408,218 394,322 362,345" fill="#161f2d"/>
+  </g>
+
+  <!-- Central Glowing Crystal Cluster bursting from the split -->
+  <g filter="url(#softGlow)">
+    <!-- Back crystal shards -->
+    <polygon points="228,238 256,142 284,238 256,282" fill="#22d3ee" opacity="0.85"/>
+    <!-- Main hero crystal spire -->
+    <polygon points="234,268 256,126 278,268 256,348" fill="url(#crystalLeft)"/>
+    <polygon points="256,126 278,268 256,348" fill="url(#crystalRight)"/>
+    <polygon points="256,126 244,224 256,248 268,224" fill="#ecfeff" opacity="0.8"/>
+
+    <!-- Left angled crystal shard -->
+    <polygon points="196,262 214,186 244,242 232,318" fill="url(#crystalLeft)"/>
+    <polygon points="214,186 244,242 232,318 218,256" fill="#67e8f9" opacity="0.7"/>
+
+    <!-- Right angled crystal shard -->
+    <polygon points="272,248 302,190 318,268 286,324" fill="url(#crystalRight)"/>
+    <polygon points="302,190 288,264 286,324 318,268" fill="#a5f3fc" opacity="0.55"/>
+
+    <!-- Lower rift crystal roots -->
+    <polygon points="222,314 256,282 290,314 256,374" fill="#06b6d4"/>
+    <polygon points="256,282 290,314 256,374" fill="#22d3ee"/>
+  </g>
+
+  <!-- Left Top: Stylized Cherry Blossom Voxel Tree -->
+  <g>
+    <!-- Dark cherry trunk -->
+    <polygon points="154,218 168,210 168,166 154,174" fill="#4c2c34"/>
+    <polygon points="168,210 182,218 182,174 168,166" fill="#3a2027"/>
+    <!-- Blossom canopy voxel clusters -->
+    <polygon points="100,152 152,126 204,152 152,178" fill="#f9a8d4"/>
+    <polygon points="100,152 152,178 152,208 100,182" fill="#f472b6"/>
+    <polygon points="152,178 204,152 204,182 152,208" fill="#db2777"/>
+
+    <!-- Upper blossom crown -->
+    <polygon points="122,122 164,100 206,122 164,144" fill="#fbcfe8"/>
+    <polygon points="122,122 164,144 164,166 122,144" fill="#f472b6"/>
+    <polygon points="164,144 206,122 206,144 164,166" fill="#ec4899"/>
+
+    <!-- Floating blossom petals -->
+    <rect x="86" y="194" width="6" height="6" rx="1" fill="#fbcfe8" opacity="0.85"/>
+    <rect x="212" y="138" width="5" height="5" rx="1" fill="#f9a8d4" opacity="0.85"/>
+  </g>
+
+  <!-- Right Top: Cozy Iron Lantern & Timber Post -->
+  <g>
+    <!-- Stone pedestal & oak post -->
+    <polygon points="326,204 344,194 362,204 344,214" fill="#94a3b8"/>
+    <polygon points="340,198 348,198 348,144 340,144" fill="#7c5332"/>
+    <polygon points="340,144 374,144 374,152 340,152" fill="#9b6e3f"/>
+    <!-- Hanging iron lantern -->
+    <rect x="364" y="152" width="4" height="10" fill="#475569"/>
+    <polygon points="354,162 378,162 374,170 358,170" fill="#334155"/>
+    <rect x="356" y="170" width="20" height="24" rx="2" fill="url(#lanternGlow)" filter="url(#softGlow)"/>
+    <rect x="361" y="175" width="10" height="14" rx="1" fill="#fef9c3"/>
+    <rect x="354" y="194" width="24" height="5" rx="1" fill="#334155"/>
+  </g>
+
+  <!-- Sparkling cyan crystal motes -->
+  <g fill="#a5f3fc">
+    <rect x="253" y="92" width="6" height="6" rx="1"/>
+    <rect x="212" y="152" width="5" height="5" rx="1" opacity="0.85"/>
+    <rect x="296" y="148" width="5" height="5" rx="1" opacity="0.8"/>
+    <rect x="236" y="384" width="4" height="4" rx="1" opacity="0.7"/>
+    <rect x="274" y="392" width="4" height="4" rx="1" opacity="0.65"/>
+  </g>
+</svg>

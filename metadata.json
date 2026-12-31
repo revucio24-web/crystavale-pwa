@@ -1,0 +1,6 @@
+{
+  "name": "Crystavale",
+  "description": "A 3D procedural voxel sandbox game with survival crafting, creative building, dynamic day-night lighting, and destructible terrain.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

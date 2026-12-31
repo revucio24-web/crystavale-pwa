@@ -1,0 +1,28 @@
+{
+  "name": "Crystavale – 3D Voxel Sandbox",
+  "short_name": "Crystavale",
+  "description": "3D procedural voxel sandbox game with survival crafting, creative building, alchemy, runic enchanting, and dynamic day-night lighting.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0e1318",
+  "theme_color": "#0e1318",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

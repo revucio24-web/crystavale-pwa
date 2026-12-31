@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="crestBg" cx="50%" cy="44%" r="65%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="60%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#070b14"/>
+    </radialGradient>
+    <radialGradient id="crestGlow" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#0284c7" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bronzeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="45%" stop-color="#d4a44a"/>
+      <stop offset="100%" stop-color="#78350f"/>
+    </linearGradient>
+    <linearGradient id="prismTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ecfeff"/>
+      <stop offset="60%" stop-color="#67e8f9"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="prismSide" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0891b2"/>
+      <stop offset="100%" stop-color="#164e63"/>
+    </linearGradient>
+    <filter id="prismBloom" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Midnight navy backdrop -->
+  <rect width="512" height="512" fill="url(#crestBg)"/>
+  <circle cx="256" cy="256" r="220" fill="url(#crestGlow)"/>
+
+  <!-- Subtle radial light rays -->
+  <g opacity="0.16" fill="#67e8f9">
+    <polygon points="256,256 232,36 280,36"/>
+    <polygon points="256,256 232,476 280,476"/>
+    <polygon points="256,256 36,232 36,280"/>
+    <polygon points="256,256 476,232 476,280"/>
+  </g>
+
+  <!-- Crossed Explorer Picks behind the octagonal ring -->
+  <g>
+    <!-- Pick 1 (Bottom-left to Top-right) -->
+    <g transform="translate(256,256) rotate(45)">
+      <rect x="-12" y="-175" width="24" height="350" rx="4" fill="#6b4423"/>
+      <rect x="-12" y="-175" width="10" height="350" rx="2" fill="#8b5a2b"/>
+      <!-- Bronze pommel -->
+      <rect x="-18" y="156" width="36" height="22" rx="4" fill="url(#bronzeGrad)"/>
+      <!-- Pick head -->
+      <path d="M-86,-132 L0,-168 L86,-132 L72,-106 L0,-130 L-72,-106 Z" fill="#cbd5e1"/>
+      <path d="M0,-168 L86,-132 L72,-106 L0,-130 Z" fill="#94a3b8"/>
+      <rect x="-20" y="-164" width="40" height="34" rx="4" fill="url(#bronzeGrad)"/>
+    </g>
+
+    <!-- Pick 2 (Bottom-right to Top-left) -->
+    <g transform="translate(256,256) rotate(-45)">
+      <rect x="-12" y="-175" width="24" height="350" rx="4" fill="#6b4423"/>
+      <rect x="-12" y="-175" width="10" height="350" rx="2" fill="#8b5a2b"/>
+      <!-- Bronze pommel -->
+      <rect x="-18" y="156" width="36" height="22" rx="4" fill="url(#bronzeGrad)"/>
+      <!-- Pick head -->
+      <path d="M-86,-132 L0,-168 L86,-132 L72,-106 L0,-130 L-72,-106 Z" fill="#cbd5e1"/>
+      <path d="M0,-168 L86,-132 L72,-106 L0,-130 Z" fill="#94a3b8"/>
+      <rect x="-20" y="-164" width="40" height="34" rx="4" fill="url(#bronzeGrad)"/>
+    </g>
+  </g>
+
+  <!-- Octagonal Basalt & Bronze Emblem Ring -->
+  <g>
+    <polygon points="194,106 318,106 406,194 406,318 318,406 194,406 106,318 106,194" fill="#1e293b" stroke="url(#bronzeGrad)" stroke-width="14"/>
+    <polygon points="204,126 308,126 386,204 386,308 308,386 204,386 126,308 126,204" fill="#0b1220" stroke="#334155" stroke-width="4"/>
+  </g>
+
+  <!-- Centerpiece Faceted Cyan & Gold Crystal Prism -->
+  <g filter="url(#prismBloom)">
+    <!-- Gold socket base -->
+    <polygon points="196,294 256,330 316,294 256,262" fill="url(#bronzeGrad)"/>
+    <!-- Main Crystal Prism -->
+    <polygon points="256,136 188,236 256,276" fill="url(#prismTop)"/>
+    <polygon points="256,136 324,236 256,276" fill="#22d3ee"/>
+    <polygon points="188,236 256,276 256,368" fill="#06b6d4"/>
+    <polygon points="324,236 256,276 256,368" fill="url(#prismSide)"/>
+    <!-- Crisp inner facet highlight -->
+    <polygon points="256,166 220,236 256,260 292,236" fill="#ecfeff" opacity="0.65"/>
+  </g>
+
+  <!-- Cardinal bronze rivet accents on octagonal frame -->
+  <g fill="#fde68a">
+    <circle cx="256" cy="106" r="6"/>
+    <circle cx="256" cy="406" r="6"/>
+    <circle cx="106" cy="256" r="6"/>
+    <circle cx="406" cy="256" r="6"/>
+  </g>
+</svg>

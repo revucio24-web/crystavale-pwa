@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="500" viewBox="0 0 1024 500" fill="none">
+  <defs>
+    <linearGradient id="fg_skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1523"/>
+      <stop offset="45%" stop-color="#132a3e"/>
+      <stop offset="78%" stop-color="#15384a"/>
+      <stop offset="100%" stop-color="#0a111a"/>
+    </linearGradient>
+    <radialGradient id="fg_moonAura" cx="74%" cy="28%" r="40%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#06b6d4" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fg_heroGlow" cx="25%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#0891b2" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0891b2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fg_lanternAura" cx="84%" cy="56%" r="22%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#f97316" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fg_crystalLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ecfeff"/>
+      <stop offset="45%" stop-color="#67e8f9"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="fg_crystalDeep" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#155e75"/>
+    </linearGradient>
+    <linearGradient id="fg_titleGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#67e8f9"/>
+    </linearGradient>
+    <linearGradient id="fg_waterGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="55%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+    <filter id="fg_glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="fg_textShadow" x="-10%" y="-20%" width="120%" height="150%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#04080f" flood-opacity="0.85"/>
+    </filter>
+  </defs>
+
+  <!-- 100% Opaque Base Layer (Google Play requires zero alpha on Feature Graphic) -->
+  <rect width="1024" height="500" fill="#0e1318"/>
+  <rect width="1024" height="500" fill="url(#fg_skyGrad)"/>
+  <rect width="1024" height="500" fill="url(#fg_moonAura)"/>
+  <rect width="1024" height="500" fill="url(#fg_heroGlow)"/>
+  <rect width="1024" height="500" fill="url(#fg_lanternAura)"/>
+
+  <!-- Twilight Stars & Voxel Moon -->
+  <g fill="#e2e8f0" opacity="0.72">
+    <rect x="92" y="54" width="4" height="4"/>
+    <rect x="174" y="88" width="3" height="3" opacity="0.6"/>
+    <rect x="332" y="42" width="4" height="4"/>
+    <rect x="468" y="68" width="3" height="3" opacity="0.6"/>
+    <rect x="614" y="48" width="4" height="4"/>
+    <rect x="742" y="92" width="3" height="3" opacity="0.55"/>
+    <rect x="928" y="58" width="4" height="4"/>
+    <rect x="852" y="138" width="3" height="3" opacity="0.5"/>
+  </g>
+  <rect x="794" y="56" width="48" height="48" rx="4" fill="#e0f2fe" opacity="0.9"/>
+  <rect x="802" y="64" width="32" height="32" rx="2" fill="#ffffff" opacity="0.85"/>
+
+  <!-- Distant Voxel Mountain Ridge & Alpine Peaks -->
+  <g>
+    <polygon points="-20,370 120,210 280,370" fill="#1e293b"/>
+    <polygon points="180,370 360,188 530,370" fill="#172231"/>
+    <polygon points="440,370 640,204 820,370" fill="#1f2c3f"/>
+    <polygon points="710,370 900,192 1050,370" fill="#16202e"/>
+    <!-- Snow highlights -->
+    <polygon points="360,188 412,240 378,236 360,252 336,232 308,242" fill="#cbd5e1" opacity="0.45"/>
+    <polygon points="640,204 686,252 652,248 640,262 612,248 590,252" fill="#cbd5e1" opacity="0.4"/>
+    <polygon points="900,192 946,244 912,240 896,256 870,242 852,244" fill="#e2e8f0" opacity="0.5"/>
+  </g>
+
+  <!-- Right Panoramic Geode Cavern Cliff & Cherry Grove Terrace -->
+  <g>
+    <!-- Foreground valley terrain band -->
+    <path d="M0,376 L190,356 L420,382 L680,348 L1024,332 L1024,500 L0,500 Z" fill="#1b3a34"/>
+    <path d="M0,418 L240,398 L540,424 L820,392 L1024,376 L1024,500 L0,500 Z" fill="#234d3e"/>
+    <!-- Shimmering River Strip -->
+    <polygon points="0,446 1024,424 1024,476 0,492" fill="url(#fg_waterGrad)" opacity="0.88"/>
+    <polygon points="0,474 1024,462 1024,500 0,500" fill="#13212c"/>
+
+    <!-- Left Voxel Cherry Blossom Cluster -->
+    <rect x="44" y="346" width="18" height="72" fill="#4c2c34"/>
+    <rect x="-4" y="294" width="110" height="58" fill="#f472b6"/>
+    <rect x="16" y="270" width="70" height="34" fill="#fbcfe8"/>
+    <rect x="56" y="314" width="48" height="38" fill="#db2777"/>
+
+    <!-- Right Crystal Spire & Timber Watch-Post -->
+    <g transform="translate(838,236)" filter="url(#fg_glow)">
+      <polygon points="24,132 52,24 80,132 52,162" fill="url(#fg_crystalLight)"/>
+      <polygon points="52,24 80,132 52,162" fill="url(#fg_crystalDeep)"/>
+      <polygon points="0,136 18,64 40,120 26,154" fill="#22d3ee"/>
+      <polygon points="68,124 92,72 106,136 82,158" fill="#67e8f9"/>
+    </g>
+    <!-- Cozy Timber & Sunstone Lantern on Far Right -->
+    <g transform="translate(946,274)">
+      <rect x="8" y="0" width="10" height="96" fill="#7c5332"/>
+      <rect x="-18" y="0" width="36" height="9" fill="#9b6e3f"/>
+      <rect x="-14" y="9" width="22" height="24" rx="2" fill="#fbbf24" filter="url(#fg_glow)"/>
+      <rect x="-10" y="13" width="14" height="16" rx="1" fill="#fef9c3"/>
+    </g>
+    <!-- Floating Voxel Crystals on Right-Midground -->
+    <g filter="url(#fg_glow)" opacity="0.85">
+      <polygon points="734,190 748,150 762,190 748,216" fill="#67e8f9"/>
+      <polygon points="944,174 956,142 968,174 956,194" fill="#22d3ee"/>
+    </g>
+  </g>
+
+  <!-- Safe-Zone Left Emblem: Split Basalt Crystal Monolith -->
+  <g transform="translate(96,104)">
+    <!-- Basalt base -->
+    <polygon points="74,218 140,282 206,218 140,196" fill="#1e293b"/>
+    <polygon points="74,218 140,282 140,226" fill="#334155"/>
+    <!-- Left Basalt Pillar Half -->
+    <polygon points="22,126 92,88 128,108 82,156" fill="#64748b"/>
+    <polygon points="22,126 82,156 82,232 32,198" fill="#334155"/>
+    <polygon points="82,156 128,108 126,222 82,232" fill="#1b2432"/>
+    <!-- Right Basalt Pillar Half -->
+    <polygon points="150,108 192,86 254,120 198,154" fill="#475569"/>
+    <polygon points="150,108 198,154 198,230 148,218" fill="#283548"/>
+    <polygon points="198,154 254,120 244,198 198,230" fill="#1e293b"/>
+    <!-- Glowing Crystal Cluster -->
+    <g filter="url(#fg_glow)">
+      <polygon points="122,162 140,48 158,162 140,224" fill="url(#fg_crystalLight)"/>
+      <polygon points="140,48 158,162 140,224" fill="url(#fg_crystalDeep)"/>
+      <polygon points="90,158 106,96 130,140 120,200" fill="url(#fg_crystalLight)"/>
+      <polygon points="152,146 176,100 188,162 162,204" fill="url(#fg_crystalDeep)"/>
+    </g>
+    <!-- Tiny Cherry Blossom & Lantern Accents on Monolith -->
+    <polygon points="26,82 64,62 102,82 64,102" fill="#f9a8d4"/>
+    <polygon points="26,82 64,102 64,122 26,102" fill="#f472b6"/>
+    <polygon points="64,102 102,82 102,102 64,122" fill="#db2777"/>
+    <rect x="208" y="88" width="16" height="18" rx="2" fill="#fbbf24" filter="url(#fg_glow)"/>
+    <rect x="212" y="92" width="8" height="10" fill="#fef9c3"/>
+  </g>
+
+  <!-- Safe-Zone Center-Right Typography Lockup (Clean, No Promo Badges) -->
+  <g filter="url(#fg_textShadow)">
+    <text x="382" y="232" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="76" font-weight="900" letter-spacing="6" fill="url(#fg_titleGrad)">CRYSTAVALE</text>
+    <!-- Accent crystal divider -->
+    <rect x="384" y="256" width="164" height="4" rx="2" fill="#22d3ee"/>
+    <polygon points="562,258 570,250 578,258 570,266" fill="#67e8f9"/>
+    <rect x="592" y="256" width="164" height="4" rx="2" fill="#fbbf24" opacity="0.88"/>
+    <text x="386" y="298" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="5" fill="#bae6fd">3D VOXEL SANDBOX</text>
+    <text x="386" y="336" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="1" fill="#cbd5e1">Explore Biomes · Craft &amp; Enchant · Survive the Abyss</text>
+  </g>
+
+  <!-- Crisp Outer Framing Line -->
+  <rect x="0.5" y="0.5" width="1023" height="499" stroke="#22d3ee" stroke-opacity="0.2"/>
+</svg>

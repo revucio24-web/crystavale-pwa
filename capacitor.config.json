@@ -1,0 +1,12 @@
+{
+  "appId": "com.crystavale.game",
+  "appName": "Crystavale",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#0e1318",
+    "allowMixedContent": false
+  }
+}
